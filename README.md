@@ -10,6 +10,20 @@ Tasks:
 - We use Amplitude Encoding for vectorization of classical embeddings to quantum embeddings.
 - We compare similarity measures between words in the classical domain with the similarity scores in the quantum domain.
 
+## Installation and Configuration
+
+### Dataset
+
+Download the following data:
+
+- [Glove vectors](https://nlp.stanford.edu/projects/glove/) (cite: pennington2014glove) 
+- [fastText vectors](https://fasttext.cc/docs/en/pretrained-vectors.html) (cite: bojanowski2017enriching)
+- [Numberbatch vectors](https://github.com/commonsense/conceptnet-numberbatch) (cite: speer2017conceptnet)
+- [word2vec](https://code.google.com/archive/p/word2vec/) (cite: )
+
+Copy the English Numberbatch file `numberbatch-en.txt` into the root folder of this repo.
+
+
 
 ## Conversion of Classical Embeddings to Quantum Embeddings
 
