@@ -16,6 +16,7 @@ glove.twitter.27B.50d.txt
 GoogleNews-vectors-negative300.bin
 wiki.en.bin
 wiki.en.vec
+*.swp
 
 # C extensions
 *.so
