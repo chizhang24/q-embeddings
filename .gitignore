@@ -182,3 +182,5 @@ cython_debug/
 
 # q_dists.ipynb is only used for testing
 q_dists.ipynb
+
+.DS_Store
