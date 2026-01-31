@@ -184,3 +184,8 @@ cython_debug/
 q_dists.ipynb
 
 .DS_Store
+/.vscode
+
+
+slurm.sh 
+test.py

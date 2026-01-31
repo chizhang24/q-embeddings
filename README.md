@@ -1,6 +1,5 @@
 # Quantum and Classical Embeddings
 
-(C) 2024 by [Damir Cavar]
 
 Quantum and classical embeddings comparison
 
@@ -42,4 +41,3 @@ See for an example implementation:
 
 
 
-[Damir Cavar]: http://damir.cavar.me/ "Damir Cavar"
