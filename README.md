@@ -1,5 +1,6 @@
 # Quantum and Classical Embeddings
 
+This is the code repository for the IEEE QCE24 poster [Semantic Similarities using Classical Embeddings in Quantum NLP](https://ieeexplore.ieee.org/document/10821048). 
 
 Quantum and classical embeddings comparison
 
